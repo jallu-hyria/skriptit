@@ -296,7 +296,7 @@ do
 	# Katsotaan lisenssit
 	
 	$SannaLisenssi = (Get-EntraUserLicenseDetail -UserId "Sanna.v$domainNimi").SkuPartNumber
-    if ($SannaLisenssi -eq "DEVELOPERPACK_E5")
+    if ($SannaLisenssi -like "*E5*")
         {
         Write-Host "Käyttäjällä nimeltään $userSanna on lisenssi" -ForegroundColor Green
         }
