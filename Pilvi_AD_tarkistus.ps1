@@ -44,7 +44,7 @@ if ($moduuliAsennettuExchange -eq "ExchangeOnlineManagement")
 	}
 else {
 	Write-Host "ExchangeOnlineManagement Powershell moduulia ei ole asennettu. Asennetaan se. Tässä voi kestää hetki!" -ForegroundColor Red
-	Install-Module -Name ExchangeOnlineManagement -Repository PSGallery -Scope AllUsers -Force -AllowClobber
+	Install-Module -Name ExchangeOnlineManagement -RequiredVersion 3.10.1 -Repository PSGallery -Scope AllUsers -Force -AllowClobber
 }
 
 Write-Host "Pyydettäessä anna pilvi toimialueesi Admin tasoiset tunnukset, jotta skripti voi tarkistaa sieltä asioita" -ForegroundColor Green
