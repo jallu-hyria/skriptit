@@ -1117,7 +1117,7 @@ do
     }
 
 	$juhoLisenssi = (Get-EntraUserLicenseDetail -UserId "juho$domainNimi").SkuPartNumber
-    if ($juhoLisenssi -eq "DEVELOPERPACK_E5")
+    if ($juhoLisenssi -like "*E5*")
         {
         Write-Host "Käyttäjällä nimeltään Juho on lisenssi" -ForegroundColor Green
         }
